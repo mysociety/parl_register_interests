@@ -1,7 +1,7 @@
 title: Category 3
 description: Gifts, benefits and hospitality from UK sources
 custom:
-  row_count: 660
+  row_count: 620
 path: category_3.parquet
 name: category_3
 profile: data-resource
@@ -81,7 +81,6 @@ schema:
       - labour
       - labourco-operative
       - liberal-democrat
-      - plaid-cymru
       - reform
       - scottish-national-party
       - uup
@@ -218,7 +217,6 @@ schema:
       - A diaspora-led international development organisation
       - 'Charity Number: 1157697'
       - 'Charity number: 210183'
-      - Company Number 00951524
     example: A diaspora-led international development organisation
   - name: donor_other_details
     type: string
@@ -251,4 +249,4 @@ schema:
       enum:
       - '3'
     example: '3'
-hash: 3d6fd4a07abd17004f6d621bd387bfa7
+hash: 297c0d6b4d746b796daa6338e5248dc8

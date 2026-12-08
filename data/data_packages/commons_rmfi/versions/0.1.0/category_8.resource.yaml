@@ -1,7 +1,7 @@
 title: Category 8
 description: Miscellaneous
 custom:
-  row_count: 931
+  row_count: 935
 path: category_8.parquet
 name: category_8
 profile: data-resource
@@ -134,6 +134,20 @@ schema:
     description: Date the second interest was updated
     constraints:
       unique: false
+      enum:
+      - '2022-02-25'
+      - '2024-02-05'
+      - '2024-09-09'
+      - '2024-10-30'
+      - '2025-09-17'
+      - '2025-09-19'
+      - '2025-11-25'
+      - '2025-12-07'
+      - '2025-12-10'
+      - '2026-02-05'
+      - '2026-06-10'
+      - '2026-06-28'
+      - '2026-08-26'
     example: '2022-02-25'
   - name: updated_3
     type: string
@@ -153,4 +167,4 @@ schema:
       enum:
       - '8'
     example: '8'
-hash: d92e91491b5cbccf609327d59ad21a25
+hash: 58820c34d405535d608be1e435c97761

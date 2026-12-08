@@ -57,6 +57,7 @@ schema:
       - '2025-06-05'
       - '2025-10-13'
       - '2026-11-15'
+      - '2026-12-01'
     example: '2022-12-09'
   - name: category
     type: string
@@ -174,4 +175,4 @@ schema:
       enum:
       - '10'
     example: '10'
-hash: 26a0d92e02f251e70fc42a540741f986
+hash: 31030554fe39e7a80ef9bfdf2a67b683

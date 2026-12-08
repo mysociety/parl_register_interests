@@ -45,4 +45,4 @@ custom:
       exclude: none
       render: true
   change_log:
-    0.1.0: 'Change in data for resource(s): overall,category_1,category_1.1,category_2,category_3,category_4,category_5,category_6,category_8'
+    0.1.0: 'Existing resource field(s) removed: donors__is_sole_beneficiary_5,donors__public_address_5,donors__is_sole_beneficiary_4,donors__public_address_4,donors__value_4,donors__is_private_individual_4,donors__payment_type_4,donors__payment_description_5,donors__payment_type_5,donors__name_4,donors__value_5,donors__is_private_individual_5,donors__payment_description_4,donors__name_5'

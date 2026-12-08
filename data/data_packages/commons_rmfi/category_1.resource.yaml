@@ -1,7 +1,7 @@
 title: Category 1
 description: Employment and earnings
 custom:
-  row_count: 282
+  row_count: 281
 path: category_1.parquet
 name: category_1
 profile: data-resource
@@ -248,4 +248,4 @@ schema:
       enum:
       - '1'
     example: '1'
-hash: e46782cc28967f846af845274eece89c
+hash: 79fa6a99b8c8ba66e9007f070a10023c

@@ -1,7 +1,7 @@
 title: Category 2
 description: Donations and other support (including loans) for activities as an MP
 custom:
-  row_count: 764
+  row_count: 761
 path: category_2.parquet
 name: category_2
 profile: data-resource
@@ -261,4 +261,4 @@ schema:
       enum:
       - '2'
     example: '2'
-hash: 614b003837d1da169812228e58d6fde0
+hash: 06c36b3aeeeb256a955194592e6e8c6c

@@ -1,7 +1,7 @@
 title: Category 1.1
 description: Employment and earnings - Ad hoc payments
 custom:
-  row_count: 576
+  row_count: 559
 path: category_1.1.parquet
 name: category_1.1
 profile: data-resource
@@ -122,6 +122,23 @@ schema:
     description: Job the MP was paid for
     constraints:
       unique: false
+      enum:
+      - Advance for a book
+      - General vascular and transplant surgery
+      - Speaking Engagement
+      - Speaking engagement
+      - Speaking engagement (York)
+      - Speaking engagement and event attendance
+      - Speaking engagement for Oxford University as part of its CEO programme delegates
+        at Tokyo University including workshop tasks and participation over three
+        days. The payer covered the costs of my return flight to Japan (£10,343.19)
+        and accommodation for three nights (£909)
+      - Speaking fee for Chief of Staff Association
+      - Speaking/interviewing event
+      - Writing an article
+      - Writing an article (not presenting a show)
+      - speaking engagement
+      - speaking engagement on 6/10/26
     example: Advance for a book
   - name: payment_type
     type: string
@@ -217,6 +234,7 @@ schema:
       enum:
       - Charity
       - Community organisation
+      - Local party organisation
       - Other
     example: Charity
   - name: donatee_details
@@ -226,6 +244,7 @@ schema:
       unique: false
       enum:
       - A community organisation in my constituency
+      - A proportion of the payment donated to charity in my constituency
       - Donated to son, who is a student
       - Jamaica Hurricane Melissa Relief Fund
       - a charity in my constituency
@@ -252,4 +271,4 @@ schema:
       enum:
       - '1.1'
     example: '1.1'
-hash: 68821f1e40fbf675f7de76f9099245a3
+hash: 9f97c65f84169e01f43da3f85322626e
