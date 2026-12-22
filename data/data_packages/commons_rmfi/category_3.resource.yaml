@@ -1,7 +1,7 @@
 title: Category 3
 description: Gifts, benefits and hospitality from UK sources
 custom:
-  row_count: 620
+  row_count: 636
 path: category_3.parquet
 name: category_3
 profile: data-resource
@@ -249,4 +249,4 @@ schema:
       enum:
       - '3'
     example: '3'
-hash: 297c0d6b4d746b796daa6338e5248dc8
+hash: 0a34d731a8dc615a0cdbf01e9a219f69

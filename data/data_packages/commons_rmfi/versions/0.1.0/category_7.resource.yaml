@@ -1,7 +1,7 @@
 title: Category 7
 description: Shareholdings
 custom:
-  row_count: 193
+  row_count: 194
 path: category_7.parquet
 name: category_7
 profile: data-resource
@@ -170,4 +170,4 @@ schema:
       enum:
       - '7'
     example: '7'
-hash: ca80a27967e9de160f91fc408f25604c
+hash: 0d2a12ca04d928d6f2984c05b955ea77

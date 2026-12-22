@@ -176,9 +176,9 @@ schema:
       unique: false
       enum:
       - 1.0
-      - 3.0
       - .nan
       - 2.0
+      - 3.0
       - 4.0
       - 5.0
       - 6.0
@@ -272,4 +272,4 @@ schema:
       enum:
       - '6'
     example: '6'
-hash: 452b4ade95a757bbc9d12623f8a28ebb
+hash: 16cd23f5066dbb9edd8ff0bfbc203674

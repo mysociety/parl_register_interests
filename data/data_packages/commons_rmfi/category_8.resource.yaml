@@ -1,7 +1,7 @@
 title: Category 8
 description: Miscellaneous
 custom:
-  row_count: 935
+  row_count: 943
 path: category_8.parquet
 name: category_8
 profile: data-resource
@@ -167,4 +167,4 @@ schema:
       enum:
       - '8'
     example: '8'
-hash: 58820c34d405535d608be1e435c97761
+hash: e9884557bf23fbd2449dd7217021f98c
