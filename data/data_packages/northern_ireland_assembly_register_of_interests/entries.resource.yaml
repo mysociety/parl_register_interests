@@ -1,7 +1,7 @@
 title: Entries
 description: "Reprocessed register of interests for the Northern Ireland Assembly\n"
 custom:
-  row_count: 490
+  row_count: 492
 path: entries.parquet
 name: entries
 profile: data-resource
@@ -106,6 +106,7 @@ schema:
       - '2026-07-02'
       - '2026-08-03'
       - '2026-11-05'
+      - '2026-12-07'
     example: '2025-06-09'
   - name: in_latest_register
     type: boolean
@@ -116,4 +117,4 @@ schema:
       - false
       - true
     example: 'False'
-hash: ff27fe7bb82f9f691a976c812957c686
+hash: 5184b4c776a806343754ae07804ddd7f
